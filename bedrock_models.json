@@ -1,7 +1,7 @@
 {
   "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html",
-  "generatedAt": "2026-12-05T11:25:34Z",
-  "modelCount": 105,
+  "generatedAt": "2026-12-06T11:16:52Z",
+  "modelCount": 111,
   "models": [
     {
       "provider": "AI21 Labs",
@@ -6484,6 +6484,87 @@
     },
     {
       "provider": "Mistral AI",
+      "modelName": "Mixtral 8x7B Instruct",
+      "launchDate": "Dec 10, 2023",
+      "modelLifecycle": "Legacy",
+      "contextWindow": "32K tokens",
+      "maxOutputTokens": "4K",
+      "inputModalities": [
+        "TEXT"
+      ],
+      "outputModalities": [
+        "TEXT"
+      ],
+      "apisSupported": [
+        "Invoke",
+        "Converse"
+      ],
+      "endpointsSupported": [
+        "bedrock-runtime"
+      ],
+      "programmaticAccess": [
+        {
+          "endpoint": "bedrock-runtime",
+          "modelId": "mistral.mixtral-8x7b-instruct-v0:1",
+          "endpointUrl": "https://bedrock-runtime.{region}.amazonaws.com"
+        }
+      ],
+      "serviceTiers": {
+        "standard": true,
+        "priority": true,
+        "flex": true,
+        "reserved": false
+      },
+      "regions": {
+        "us-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "us-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ca-central-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-3": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-south-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "sa-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        }
+      }
+    },
+    {
+      "provider": "Mistral AI",
       "modelName": "Pixtral Large",
       "launchDate": "Nov 19, 2024",
       "modelLifecycle": "Active",
@@ -7320,6 +7401,138 @@
         {
           "endpoint": "bedrock-mantle",
           "modelId": "nvidia.nemotron-nano-9b-v2",
+          "endpointUrl": "https://bedrock-mantle.{region}.api.aws/v1"
+        }
+      ],
+      "serviceTiers": {
+        "standard": true,
+        "priority": true,
+        "flex": true,
+        "reserved": false
+      },
+      "regions": {
+        "us-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "us-east-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "us-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-south-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-northeast-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-south-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "sa-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-3": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-4": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-northeast-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ov-west-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-central-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-north-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        }
+      }
+    },
+    {
+      "provider": "NVIDIA",
+      "modelName": "Nemotron Nano 3 30B",
+      "launchDate": "Dec 15, 2025",
+      "modelLifecycle": "Active",
+      "contextWindow": "256K tokens",
+      "maxOutputTokens": "8K",
+      "reasoning": true,
+      "inputModalities": [
+        "TEXT"
+      ],
+      "outputModalities": [
+        "TEXT"
+      ],
+      "apisSupported": [
+        "Chat Completions",
+        "Invoke",
+        "Converse"
+      ],
+      "endpointsSupported": [
+        "bedrock-runtime",
+        "bedrock-mantle"
+      ],
+      "programmaticAccess": [
+        {
+          "endpoint": "bedrock-runtime",
+          "modelId": "nvidia.nemotron-nano-3-30b",
+          "endpointUrl": "https://bedrock-runtime.{region}.amazonaws.com",
+          "geoInferenceIds": [
+            "us-gov.nvidia.nemotron-nano-3-30b"
+          ]
+        },
+        {
+          "endpoint": "bedrock-mantle",
+          "modelId": "nvidia.nemotron-nano-3-30b",
           "endpointUrl": "https://bedrock-mantle.{region}.api.aws/v1"
         }
       ],
@@ -8570,6 +8783,253 @@
       }
     },
     {
+      "provider": "Qwen",
+      "modelName": "Qwen3 VL 235B A22B",
+      "launchDate": "Sep 23, 2025",
+      "modelLifecycle": "Active",
+      "contextWindow": "256K tokens",
+      "maxOutputTokens": "8K",
+      "inputModalities": [
+        "IMAGE",
+        "TEXT"
+      ],
+      "outputModalities": [
+        "TEXT"
+      ],
+      "apisSupported": [
+        "Chat Completions",
+        "Invoke",
+        "Converse"
+      ],
+      "endpointsSupported": [
+        "bedrock-runtime",
+        "bedrock-mantle"
+      ],
+      "programmaticAccess": [
+        {
+          "endpoint": "bedrock-runtime",
+          "modelId": "qwen.qwen3-vl-235b-a22b",
+          "endpointUrl": "https://bedrock-runtime.{region}.amazonaws.com"
+        },
+        {
+          "endpoint": "bedrock-mantle",
+          "modelId": "qwen.qwen3-vl-235b-a22b-instruct",
+          "endpointUrl": "https://bedrock-mantle.{region}.api.aws/v1"
+        }
+      ],
+      "serviceTiers": {
+        "standard": true,
+        "priority": true,
+        "flex": true,
+        "reserved": false
+      },
+      "regions": {
+        "us-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "us-east-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "us-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-central-1": {
+          "inRegion": false,
+          "geo": false,
+          "global": false
+        },
+        "eu-north-1": {
+          "inRegion": false,
+          "geo": false,
+          "global": false
+        },
+        "eu-south-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-northeast-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-northeast-2": {
+          "inRegion": false,
+          "geo": false,
+          "global": false
+        },
+        "ap-south-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-1": {
+          "inRegion": false,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-3": {
+          "inRegion": false,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-4": {
+          "inRegion": false,
+          "geo": false,
+          "global": false
+        },
+        "sa-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        }
+      }
+    },
+    {
+      "provider": "Qwen",
+      "modelName": "Qwen3-Coder-30B-A3B-Instruct",
+      "launchDate": "Jul 31, 2025",
+      "modelLifecycle": "Legacy",
+      "contextWindow": "256K tokens",
+      "maxOutputTokens": "16K",
+      "inputModalities": [
+        "TEXT"
+      ],
+      "outputModalities": [
+        "TEXT"
+      ],
+      "apisSupported": [
+        "Chat Completions",
+        "Invoke",
+        "Converse"
+      ],
+      "endpointsSupported": [
+        "bedrock-runtime",
+        "bedrock-mantle"
+      ],
+      "programmaticAccess": [
+        {
+          "endpoint": "bedrock-runtime",
+          "modelId": "qwen.qwen3-coder-30b-a3b-v1:0",
+          "endpointUrl": "https://bedrock-runtime.{region}.amazonaws.com"
+        },
+        {
+          "endpoint": "bedrock-mantle",
+          "modelId": "qwen.qwen3-coder-30b-a3b-instruct",
+          "endpointUrl": "https://bedrock-mantle.{region}.api.aws/v1"
+        }
+      ],
+      "serviceTiers": {
+        "standard": true,
+        "priority": true,
+        "flex": true,
+        "reserved": false
+      },
+      "regions": {
+        "us-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "us-east-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "us-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-central-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-north-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-south-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-northeast-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-northeast-2": {
+          "inRegion": false,
+          "geo": false,
+          "global": false
+        },
+        "ap-south-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-1": {
+          "inRegion": false,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-3": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-4": {
+          "inRegion": false,
+          "geo": false,
+          "global": false
+        },
+        "sa-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        }
+      }
+    },
+    {
       "provider": "Stability AI",
       "modelName": "Stable Image Conservative Upscale",
       "launchDate": "May 20, 2024",
@@ -9091,6 +9551,58 @@
     },
     {
       "provider": "Stability AI",
+      "modelName": "Stable Image Search and Replace",
+      "launchDate": "Oct 2024",
+      "modelLifecycle": "Active",
+      "inputModalities": [
+        "IMAGE",
+        "TEXT"
+      ],
+      "outputModalities": [
+        "IMAGE"
+      ],
+      "apisSupported": [
+        "Invoke"
+      ],
+      "endpointsSupported": [
+        "bedrock-runtime"
+      ],
+      "programmaticAccess": [
+        {
+          "endpoint": "bedrock-runtime",
+          "modelId": "stability.stable-image-search-replace-v1:0",
+          "endpointUrl": "https://bedrock-runtime.{region}.amazonaws.com",
+          "geoInferenceIds": [
+            "us.stability.stable-image-search-replace-v1:0"
+          ]
+        }
+      ],
+      "serviceTiers": {
+        "standard": true,
+        "priority": false,
+        "flex": false,
+        "reserved": false
+      },
+      "regions": {
+        "us-east-1": {
+          "inRegion": false,
+          "geo": true,
+          "global": false
+        },
+        "us-east-2": {
+          "inRegion": false,
+          "geo": true,
+          "global": false
+        },
+        "us-west-2": {
+          "inRegion": false,
+          "geo": true,
+          "global": false
+        }
+      }
+    },
+    {
+      "provider": "Stability AI",
       "modelName": "Stable Image Style Guide",
       "launchDate": "Oct 2024",
       "modelLifecycle": "Active",
@@ -9498,6 +10010,130 @@
           "inRegion": false,
           "geo": false,
           "global": true
+        }
+      }
+    },
+    {
+      "provider": "Writer",
+      "modelName": "Palmyra Vision 7B",
+      "launchDate": "Mar 26, 2026",
+      "modelLifecycle": "Active",
+      "contextWindow": "4K tokens",
+      "maxOutputTokens": "4K",
+      "inputModalities": [
+        "IMAGE",
+        "TEXT"
+      ],
+      "outputModalities": [
+        "TEXT"
+      ],
+      "apisSupported": [
+        "Chat Completions",
+        "Invoke",
+        "Converse"
+      ],
+      "endpointsSupported": [
+        "bedrock-runtime",
+        "bedrock-mantle"
+      ],
+      "programmaticAccess": [
+        {
+          "endpoint": "bedrock-runtime",
+          "modelId": "writer.palmyra-vision-7b",
+          "endpointUrl": "https://bedrock-runtime.{region}.amazonaws.com"
+        },
+        {
+          "endpoint": "bedrock-mantle",
+          "modelId": "writer.palmyra-vision-7b",
+          "endpointUrl": "https://bedrock-mantle.{region}.api.aws/v1"
+        }
+      ],
+      "serviceTiers": {
+        "standard": true,
+        "priority": true,
+        "flex": true,
+        "reserved": false
+      },
+      "regions": {
+        "us-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "us-east-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "us-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-northeast-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-3": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-4": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-northeast-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-south-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "ap-southeast-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-central-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-north-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-south-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "eu-west-2": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
+        },
+        "sa-east-1": {
+          "inRegion": true,
+          "geo": false,
+          "global": false
         }
       }
     },
