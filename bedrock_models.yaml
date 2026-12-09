@@ -1,5 +1,5 @@
 source: https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html
-generatedAt: '2026-12-06T11:16:52Z'
+generatedAt: '2026-12-09T15:51:04Z'
 modelCount: 111
 models:
 - provider: AI21 Labs
@@ -4453,7 +4453,7 @@ models:
 - provider: Mistral AI
   modelName: Ministral 14B 3.0
   launchDate: Dec 2, 2025
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
@@ -4548,7 +4548,7 @@ models:
 - provider: Mistral AI
   modelName: Ministral 3 8B
   launchDate: Dec 02, 2025
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
@@ -4643,7 +4643,7 @@ models:
 - provider: Mistral AI
   modelName: Ministral 3B
   launchDate: Dec 2, 2025
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
@@ -5337,7 +5337,7 @@ models:
 - provider: Moonshot AI
   modelName: Kimi K2.5
   launchDate: Jan 27, 2026
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   contextWindow: 256K tokens
   maxOutputTokens: 16K
   inputModalities:
@@ -7962,7 +7962,7 @@ models:
 - provider: Z.AI
   modelName: GLM 5
   launchDate: Feb 11, 2026
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   contextWindow: 200K tokens
   maxOutputTokens: 128K
   inputModalities:
