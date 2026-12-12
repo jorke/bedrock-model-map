@@ -1,5 +1,5 @@
 source: https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html
-generatedAt: '2026-12-09T15:51:04Z'
+generatedAt: '2026-12-12T17:38:01Z'
 modelCount: 111
 models:
 - provider: AI21 Labs
@@ -6890,7 +6890,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Conservative Upscale
   launchDate: May 20, 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -6927,7 +6927,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Control Sketch
   launchDate: Jul 13, 2023
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -6964,7 +6964,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Control Structure
   launchDate: Apr 30, 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7001,7 +7001,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Creative Upscale
   launchDate: Mar 21, 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7038,7 +7038,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Erase Object
   launchDate: May 20, 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7075,7 +7075,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Fast Upscale
   launchDate: Sep 10, 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7112,7 +7112,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Inpaint
   launchDate: Nov 2022
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7149,7 +7149,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Outpaint
   launchDate: Nov 24, 2022
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7186,7 +7186,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Remove Background
   launchDate: Nov 7, 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7223,7 +7223,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Search and Recolor
   launchDate: Aug 19, 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7260,7 +7260,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Search and Replace
   launchDate: Oct 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7297,7 +7297,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Style Guide
   launchDate: Oct 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
@@ -7334,7 +7334,7 @@ models:
 - provider: Stability AI
   modelName: Stable Image Style Transfer
   launchDate: Oct 2024
-  modelLifecycle: Active
+  modelLifecycle: Legacy
   inputModalities:
   - IMAGE
   - TEXT
