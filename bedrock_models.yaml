@@ -1,5 +1,5 @@
 source: https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html
-generatedAt: '2026-12-12T17:38:01Z'
+generatedAt: '2026-12-18T09:03:11Z'
 modelCount: 111
 models:
 - provider: AI21 Labs
@@ -49,16 +49,16 @@ models:
   launchDate: Oct 28, 2025
   modelLifecycle: Active
   inputModalities:
-  - AUDIO
-  - IMAGE
-  - TEXT
-  - VIDEO
+  - "AUDIO \u2014 YES"
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   apisSupported:
-  - StartAsyncInvoke
+  - "StartAsyncInvoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.nova-2-multimodal-embeddings-v1:0
@@ -86,16 +86,16 @@ models:
   reasoning: true
   knowledgeCutoff: Oct 2025
   inputModalities:
-  - IMAGE
-  - TEXT
-  - VIDEO
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.nova-2-lite-v1:0
@@ -223,15 +223,15 @@ models:
   contextWindow: 1M tokens
   maxOutputTokens: 64K
   inputModalities:
-  - SPEECH
-  - TEXT
+  - "SPEECH \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - SPEECH
-  - TEXT
+  - "SPEECH \u2014 YES"
+  - "TEXT \u2014 YES"
   apisSupported:
-  - InvokeModelWithBidirectionalStream
+  - "InvokeModelWithBidirectionalStream \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.nova-2-sonic-v1:0
@@ -263,14 +263,14 @@ models:
   launchDate: Dec 3, 2024
   modelLifecycle: 'EOL: 2026-09-30'
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.nova-canvas-v1:0
@@ -301,16 +301,16 @@ models:
   maxOutputTokens: 10K
   knowledgeCutoff: Oct 2024
   inputModalities:
-  - IMAGE
-  - TEXT
-  - VIDEO
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.nova-lite-v1:0
@@ -422,14 +422,14 @@ models:
   maxOutputTokens: 10K
   knowledgeCutoff: Oct 2024
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.nova-micro-v1:0
@@ -519,16 +519,16 @@ models:
   maxOutputTokens: 10K
   knowledgeCutoff: Oct 2024
   inputModalities:
-  - IMAGE
-  - TEXT
-  - VIDEO
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.nova-pro-v1:0
@@ -644,14 +644,14 @@ models:
   launchDate: Dec 3, 2024
   modelLifecycle: 'EOL: 2026-09-30'
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - VIDEO
+  - "VIDEO \u2014 YES"
   apisSupported:
-  - StartAsyncInvoke
+  - "StartAsyncInvoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.nova-reel-v1:0
@@ -680,13 +680,13 @@ models:
   modelLifecycle: Active
   contextWindow: 8K tokens
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.titan-embed-text-v1
@@ -718,11 +718,11 @@ models:
   modelLifecycle: Active
   contextWindow: 8K tokens
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.titan-embed-g1-text-02
@@ -741,14 +741,14 @@ models:
   launchDate: Nov 29, 2023
   modelLifecycle: Active
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.titan-embed-image-v1
@@ -805,13 +805,13 @@ models:
   modelLifecycle: Active
   contextWindow: 8K tokens
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: amazon.titan-embed-text-v2:0
@@ -2448,14 +2448,14 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Mar 2024
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: cohere.command-r-v1:0
@@ -2482,14 +2482,14 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Mar 2024
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: cohere.command-r-plus-v1:0
@@ -2514,13 +2514,13 @@ models:
   modelLifecycle: Active
   contextWindow: 512 tokens
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: cohere.embed-english-v3
@@ -2585,13 +2585,13 @@ models:
   modelLifecycle: Active
   contextWindow: 512 tokens
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: cohere.embed-multilingual-v3
@@ -2656,14 +2656,14 @@ models:
   modelLifecycle: Active
   contextWindow: 128K tokens
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: cohere.embed-v4:0
@@ -2777,13 +2777,13 @@ models:
   modelLifecycle: Active
   contextWindow: 4K tokens
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: cohere.rerank-v3-5:0
@@ -2822,16 +2822,16 @@ models:
   maxOutputTokens: 8K
   knowledgeCutoff: Mar 2025
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: deepseek.v3.2
@@ -2906,14 +2906,14 @@ models:
   reasoning: true
   knowledgeCutoff: Jan 2025
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: deepseek.r1-v1:0
@@ -2946,16 +2946,16 @@ models:
   maxOutputTokens: 8K
   knowledgeCutoff: Jan 2025
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: deepseek.v3-v1:0
@@ -3028,17 +3028,17 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: google.gemma-3-12b-it
@@ -3123,17 +3123,17 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: google.gemma-3-27b-it
@@ -3218,17 +3218,17 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: google.gemma-3-4b-it
@@ -3312,16 +3312,16 @@ models:
   modelLifecycle: Active
   contextWindow: 256K tokens
   inputModalities:
-  - IMAGE
-  - TEXT
-  - VIDEO
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Responses
-  - Chat Completions
+  - "Responses \u2014 Yes"
+  - "Chat Completions \u2014 Yes"
   endpointsSupported:
-  - bedrock-mantle
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-mantle
     modelId: google.gemma-4-26b-a4b
@@ -3358,16 +3358,16 @@ models:
   modelLifecycle: Active
   contextWindow: 256K tokens
   inputModalities:
-  - IMAGE
-  - TEXT
-  - VIDEO
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Responses
-  - Chat Completions
+  - "Responses \u2014 Yes"
+  - "Chat Completions \u2014 Yes"
   endpointsSupported:
-  - bedrock-mantle
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-mantle
     modelId: google.gemma-4-31b
@@ -3404,17 +3404,17 @@ models:
   modelLifecycle: Active
   contextWindow: 128K tokens
   inputModalities:
-  - AUDIO
-  - IMAGE
-  - TEXT
-  - VIDEO
+  - "AUDIO \u2014 YES"
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Responses
-  - Chat Completions
+  - "Responses \u2014 Yes"
+  - "Chat Completions \u2014 Yes"
   endpointsSupported:
-  - bedrock-mantle
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-mantle
     modelId: google.gemma-4-e2b
@@ -3453,14 +3453,14 @@ models:
   maxOutputTokens: 8K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-70b-instruct-v1:0
@@ -3503,14 +3503,14 @@ models:
   maxOutputTokens: 8K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-8b-instruct-v1:0
@@ -3553,13 +3553,13 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Converse
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-1-405b-instruct-v1:0
@@ -3588,14 +3588,14 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-1-70b-instruct-v1:0
@@ -3628,14 +3628,14 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-1-8b-instruct-v1:0
@@ -3668,15 +3668,15 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-2-11b-instruct-v1:0
@@ -3709,14 +3709,14 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-2-1b-instruct-v1:0
@@ -3762,14 +3762,14 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-2-3b-instruct-v1:0
@@ -3815,15 +3815,15 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-2-90b-instruct-v1:0
@@ -3856,14 +3856,14 @@ models:
   maxOutputTokens: 4K
   knowledgeCutoff: Dec 2023
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama3-3-70b-instruct-v1:0
@@ -3896,15 +3896,15 @@ models:
   maxOutputTokens: 8K
   knowledgeCutoff: Aug 2024
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama4-maverick-17b-instruct-v1:0
@@ -3941,15 +3941,15 @@ models:
   maxOutputTokens: 8K
   knowledgeCutoff: Aug 2024
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: meta.llama4-scout-17b-instruct-v1:0
@@ -3985,16 +3985,16 @@ models:
   contextWindow: 1M tokens
   maxOutputTokens: 8K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: minimax.minimax-m2
@@ -4079,16 +4079,16 @@ models:
   contextWindow: 196K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: minimax.minimax-m2.1
@@ -4173,16 +4173,16 @@ models:
   contextWindow: 196K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: minimax.minimax-m2.5
@@ -4267,16 +4267,16 @@ models:
   contextWindow: 256K tokens
   maxOutputTokens: 32K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.devstral-2-123b
@@ -4362,17 +4362,17 @@ models:
   maxOutputTokens: 40K
   reasoning: true
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.magistral-small-2509
@@ -4457,17 +4457,17 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.ministral-3-14b-instruct
@@ -4552,17 +4552,17 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.ministral-3-8b-instruct
@@ -4647,17 +4647,17 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.ministral-3-3b-instruct
@@ -4742,14 +4742,14 @@ models:
   contextWindow: 32K tokens
   maxOutputTokens: 4K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.mistral-7b-instruct-v0:2
@@ -4803,14 +4803,14 @@ models:
   contextWindow: 32K tokens
   maxOutputTokens: 4K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.mistral-large-2402-v1:0
@@ -4864,17 +4864,17 @@ models:
   contextWindow: 256K tokens
   maxOutputTokens: 32K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.mistral-large-3-675b-instruct
@@ -4923,14 +4923,14 @@ models:
   contextWindow: 32K tokens
   maxOutputTokens: 4K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.mistral-small-2402-v1:0
@@ -4952,14 +4952,14 @@ models:
   contextWindow: 32K tokens
   maxOutputTokens: 4K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.mixtral-8x7b-instruct-v0:1
@@ -5013,15 +5013,15 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 16K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.pixtral-large-2502-v1:0
@@ -5069,17 +5069,17 @@ models:
   modelLifecycle: Legacy
   contextWindow: 32K tokens
   inputModalities:
-  - SPEECH
-  - TEXT
+  - "SPEECH \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.voxtral-mini-3b-2507
@@ -5163,17 +5163,17 @@ models:
   modelLifecycle: Legacy
   contextWindow: 32K tokens
   inputModalities:
-  - SPEECH
-  - TEXT
+  - "SPEECH \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: mistral.voxtral-small-24b-2507
@@ -5259,16 +5259,16 @@ models:
   maxOutputTokens: 16K
   reasoning: true
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: moonshot.kimi-k2-thinking
@@ -5341,17 +5341,17 @@ models:
   contextWindow: 256K tokens
   maxOutputTokens: 16K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: moonshotai.kimi-k2.5
@@ -5425,16 +5425,16 @@ models:
   maxOutputTokens: 32K
   reasoning: true
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: nvidia.nemotron-super-3-120b
@@ -5525,17 +5525,17 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: nvidia.nemotron-nano-12b-v2
@@ -5626,16 +5626,16 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: nvidia.nemotron-nano-9b-v2
@@ -5727,16 +5727,16 @@ models:
   maxOutputTokens: 8K
   reasoning: true
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: nvidia.nemotron-nano-3-30b
@@ -6245,16 +6245,16 @@ models:
   maxOutputTokens: 8K
   reasoning: true
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: qwen.qwen3-235b-a22b-2507-v1:0
@@ -6340,16 +6340,16 @@ models:
   maxOutputTokens: 8K
   reasoning: true
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: qwen.qwen3-32b-v1:0
@@ -6434,16 +6434,16 @@ models:
   contextWindow: 256K tokens
   maxOutputTokens: 16K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: qwen.qwen3-coder-480b-a35b-v1:0
@@ -6516,16 +6516,16 @@ models:
   contextWindow: 256K tokens
   maxOutputTokens: 16K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: qwen.qwen3-coder-next
@@ -6611,16 +6611,16 @@ models:
   maxOutputTokens: 8K
   reasoning: true
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: qwen.qwen3-next-80b-a3b
@@ -6705,17 +6705,17 @@ models:
   contextWindow: 256K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: qwen.qwen3-vl-235b-a22b
@@ -6800,16 +6800,16 @@ models:
   contextWindow: 256K tokens
   maxOutputTokens: 16K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: qwen.qwen3-coder-30b-a3b-v1:0
@@ -6892,14 +6892,14 @@ models:
   launchDate: May 20, 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-conservative-upscale-v1:0
@@ -6929,14 +6929,14 @@ models:
   launchDate: Jul 13, 2023
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-image-control-sketch-v1:0
@@ -6966,14 +6966,14 @@ models:
   launchDate: Apr 30, 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-image-control-structure-v1:0
@@ -7003,14 +7003,14 @@ models:
   launchDate: Mar 21, 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-creative-upscale-v1:0
@@ -7040,14 +7040,14 @@ models:
   launchDate: May 20, 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-image-erase-object-v1:0
@@ -7077,14 +7077,14 @@ models:
   launchDate: Sep 10, 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-fast-upscale-v1:0
@@ -7114,14 +7114,14 @@ models:
   launchDate: Nov 2022
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-image-inpaint-v1:0
@@ -7151,14 +7151,14 @@ models:
   launchDate: Nov 24, 2022
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-outpaint-v1:0
@@ -7188,14 +7188,14 @@ models:
   launchDate: Nov 7, 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-image-remove-background-v1:0
@@ -7225,14 +7225,14 @@ models:
   launchDate: Aug 19, 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-image-search-recolor-v1:0
@@ -7262,14 +7262,14 @@ models:
   launchDate: Oct 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-image-search-replace-v1:0
@@ -7299,14 +7299,14 @@ models:
   launchDate: Oct 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-image-style-guide-v1:0
@@ -7336,14 +7336,14 @@ models:
   launchDate: Oct 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - IMAGE
+  - "IMAGE \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: stability.stable-style-transfer-v1:0
@@ -7373,17 +7373,17 @@ models:
   launchDate: Oct 29, 2025
   modelLifecycle: Legacy in ap-northeast-2; Active in other Regions
   inputModalities:
-  - IMAGE
-  - SPEECH
-  - TEXT
-  - VIDEO
+  - "IMAGE \u2014 YES"
+  - "SPEECH \u2014 YES"
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   apisSupported:
-  - Invoke
-  - StartAsyncInvoke
+  - "Invoke \u2014 Yes"
+  - "StartAsyncInvoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: twelvelabs.marengo-embed-3-0-v1:0
@@ -7414,16 +7414,16 @@ models:
   launchDate: Dec 4, 2024
   modelLifecycle: Legacy
   inputModalities:
-  - IMAGE
-  - SPEECH
-  - TEXT
-  - VIDEO
+  - "IMAGE \u2014 YES"
+  - "SPEECH \u2014 YES"
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - EMBEDDING
+  - "EMBEDDING \u2014 YES"
   apisSupported:
-  - StartAsyncInvoke
+  - "StartAsyncInvoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: twelvelabs.marengo-embed-2-7-v1:0
@@ -7450,14 +7450,14 @@ models:
   launchDate: Feb 11, 2025
   modelLifecycle: Legacy
   inputModalities:
-  - TEXT
-  - VIDEO
+  - "TEXT \u2014 YES"
+  - "VIDEO \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
+  - "Invoke \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: twelvelabs.pegasus-1-2-v1:0
@@ -7609,17 +7609,17 @@ models:
   contextWindow: 4K tokens
   maxOutputTokens: 4K
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: writer.palmyra-vision-7b
@@ -7704,14 +7704,14 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: writer.palmyra-x4-v1:0
@@ -7747,14 +7747,14 @@ models:
   contextWindow: 128K tokens
   maxOutputTokens: 8K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Invoke
-  - Converse
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
+  - "bedrock-runtime \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: writer.palmyra-x5-v1:0
@@ -7790,16 +7790,16 @@ models:
   contextWindow: 203K tokens
   maxOutputTokens: 128K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: zai.glm-4.7
@@ -7872,16 +7872,16 @@ models:
   contextWindow: 203K tokens
   maxOutputTokens: 128K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: zai.glm-4.7-flash
@@ -7966,16 +7966,16 @@ models:
   contextWindow: 200K tokens
   maxOutputTokens: 128K
   inputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Invoke
-  - Converse
+  - "Chat Completions \u2014 Yes"
+  - "Invoke \u2014 Yes"
+  - "Converse \u2014 Yes"
   endpointsSupported:
-  - bedrock-runtime
-  - bedrock-mantle
+  - "bedrock-runtime \u2014 Yes"
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-runtime
     modelId: zai.glm-5
@@ -8048,15 +8048,15 @@ models:
   contextWindow: 1M tokens
   reasoning: true
   inputModalities:
-  - IMAGE
-  - TEXT
+  - "IMAGE \u2014 YES"
+  - "TEXT \u2014 YES"
   outputModalities:
-  - TEXT
+  - "TEXT \u2014 YES"
   apisSupported:
-  - Chat Completions
-  - Responses
+  - "Chat Completions \u2014 Yes"
+  - "Responses \u2014 Yes"
   endpointsSupported:
-  - bedrock-mantle
+  - "bedrock-mantle \u2014 Yes"
   programmaticAccess:
   - endpoint: bedrock-mantle
     modelId: xai.grok-4.3

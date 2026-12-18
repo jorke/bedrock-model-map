@@ -1,6 +1,6 @@
 {
   "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html",
-  "generatedAt": "2026-12-12T17:38:01Z",
+  "generatedAt": "2026-12-18T09:03:11Z",
   "modelCount": 111,
   "models": [
     {
@@ -67,19 +67,19 @@
       "launchDate": "Oct 28, 2025",
       "modelLifecycle": "Active",
       "inputModalities": [
-        "AUDIO",
-        "IMAGE",
-        "TEXT",
-        "VIDEO"
+        "AUDIO \u2014 YES",
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "apisSupported": [
-        "StartAsyncInvoke"
+        "StartAsyncInvoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -117,19 +117,19 @@
       "reasoning": true,
       "knowledgeCutoff": "Oct 2025",
       "inputModalities": [
-        "IMAGE",
-        "TEXT",
-        "VIDEO"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -293,18 +293,18 @@
       "contextWindow": "1M tokens",
       "maxOutputTokens": "64K",
       "inputModalities": [
-        "SPEECH",
-        "TEXT"
+        "SPEECH \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "SPEECH",
-        "TEXT"
+        "SPEECH \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "InvokeModelWithBidirectionalStream"
+        "InvokeModelWithBidirectionalStream \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -348,17 +348,17 @@
       "launchDate": "Dec 3, 2024",
       "modelLifecycle": "EOL: 2026-09-30",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -400,19 +400,19 @@
       "maxOutputTokens": "10K",
       "knowledgeCutoff": "Oct 2024",
       "inputModalities": [
-        "IMAGE",
-        "TEXT",
-        "VIDEO"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -555,17 +555,17 @@
       "maxOutputTokens": "10K",
       "knowledgeCutoff": "Oct 2024",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -681,19 +681,19 @@
       "maxOutputTokens": "10K",
       "knowledgeCutoff": "Oct 2024",
       "inputModalities": [
-        "IMAGE",
-        "TEXT",
-        "VIDEO"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -842,17 +842,17 @@
       "launchDate": "Dec 3, 2024",
       "modelLifecycle": "EOL: 2026-09-30",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "VIDEO"
+        "VIDEO \u2014 YES"
       ],
       "apisSupported": [
-        "StartAsyncInvoke"
+        "StartAsyncInvoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -892,16 +892,16 @@
       "modelLifecycle": "Active",
       "contextWindow": "8K tokens",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -945,13 +945,13 @@
       "modelLifecycle": "Active",
       "contextWindow": "8K tokens",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -979,17 +979,17 @@
       "launchDate": "Nov 29, 2023",
       "modelLifecycle": "Active",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -1064,16 +1064,16 @@
       "modelLifecycle": "Active",
       "contextWindow": "8K tokens",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3165,17 +3165,17 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Mar 2024",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3212,17 +3212,17 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Mar 2024",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3257,16 +3257,16 @@
       "modelLifecycle": "Active",
       "contextWindow": "512 tokens",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3351,16 +3351,16 @@
       "modelLifecycle": "Active",
       "contextWindow": "512 tokens",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3445,17 +3445,17 @@
       "modelLifecycle": "Active",
       "contextWindow": "128K tokens",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3602,16 +3602,16 @@
       "modelLifecycle": "Active",
       "contextWindow": "4K tokens",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3663,19 +3663,19 @@
       "maxOutputTokens": "8K",
       "knowledgeCutoff": "Mar 2025",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3773,17 +3773,17 @@
       "reasoning": true,
       "knowledgeCutoff": "Jan 2025",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3828,19 +3828,19 @@
       "maxOutputTokens": "8K",
       "knowledgeCutoff": "Jan 2025",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -3936,20 +3936,20 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4060,20 +4060,20 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4184,20 +4184,20 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4307,19 +4307,19 @@
       "modelLifecycle": "Active",
       "contextWindow": "256K tokens",
       "inputModalities": [
-        "IMAGE",
-        "TEXT",
-        "VIDEO"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Responses",
-        "Chat Completions"
+        "Responses \u2014 Yes",
+        "Chat Completions \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-mantle"
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4369,19 +4369,19 @@
       "modelLifecycle": "Active",
       "contextWindow": "256K tokens",
       "inputModalities": [
-        "IMAGE",
-        "TEXT",
-        "VIDEO"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Responses",
-        "Chat Completions"
+        "Responses \u2014 Yes",
+        "Chat Completions \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-mantle"
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4431,20 +4431,20 @@
       "modelLifecycle": "Active",
       "contextWindow": "128K tokens",
       "inputModalities": [
-        "AUDIO",
-        "IMAGE",
-        "TEXT",
-        "VIDEO"
+        "AUDIO \u2014 YES",
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Responses",
-        "Chat Completions"
+        "Responses \u2014 Yes",
+        "Chat Completions \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-mantle"
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4496,17 +4496,17 @@
       "maxOutputTokens": "8K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4563,17 +4563,17 @@
       "maxOutputTokens": "8K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4630,16 +4630,16 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Converse"
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4679,17 +4679,17 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4734,17 +4734,17 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4789,18 +4789,18 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4845,17 +4845,17 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4916,17 +4916,17 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -4987,18 +4987,18 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5043,17 +5043,17 @@
       "maxOutputTokens": "4K",
       "knowledgeCutoff": "Dec 2023",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5098,18 +5098,18 @@
       "maxOutputTokens": "8K",
       "knowledgeCutoff": "Aug 2024",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5159,18 +5159,18 @@
       "maxOutputTokens": "8K",
       "knowledgeCutoff": "Aug 2024",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5219,19 +5219,19 @@
       "contextWindow": "1M tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5342,19 +5342,19 @@
       "contextWindow": "196K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5465,19 +5465,19 @@
       "contextWindow": "196K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5588,19 +5588,19 @@
       "contextWindow": "256K tokens",
       "maxOutputTokens": "32K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5712,20 +5712,20 @@
       "maxOutputTokens": "40K",
       "reasoning": true,
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5836,20 +5836,20 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -5960,20 +5960,20 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6084,20 +6084,20 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6208,17 +6208,17 @@
       "contextWindow": "32K tokens",
       "maxOutputTokens": "4K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6289,17 +6289,17 @@
       "contextWindow": "32K tokens",
       "maxOutputTokens": "4K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6370,20 +6370,20 @@
       "contextWindow": "256K tokens",
       "maxOutputTokens": "32K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6449,17 +6449,17 @@
       "contextWindow": "32K tokens",
       "maxOutputTokens": "4K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6490,17 +6490,17 @@
       "contextWindow": "32K tokens",
       "maxOutputTokens": "4K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6571,18 +6571,18 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "16K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6646,20 +6646,20 @@
       "modelLifecycle": "Legacy",
       "contextWindow": "32K tokens",
       "inputModalities": [
-        "SPEECH",
-        "TEXT"
+        "SPEECH \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6769,20 +6769,20 @@
       "modelLifecycle": "Legacy",
       "contextWindow": "32K tokens",
       "inputModalities": [
-        "SPEECH",
-        "TEXT"
+        "SPEECH \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -6894,19 +6894,19 @@
       "maxOutputTokens": "16K",
       "reasoning": true,
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -7002,20 +7002,20 @@
       "contextWindow": "256K tokens",
       "maxOutputTokens": "16K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -7112,19 +7112,19 @@
       "maxOutputTokens": "32K",
       "reasoning": true,
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -7243,20 +7243,20 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -7375,19 +7375,19 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -7507,19 +7507,19 @@
       "maxOutputTokens": "8K",
       "reasoning": true,
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -8188,19 +8188,19 @@
       "maxOutputTokens": "8K",
       "reasoning": true,
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -8312,19 +8312,19 @@
       "maxOutputTokens": "8K",
       "reasoning": true,
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -8435,19 +8435,19 @@
       "contextWindow": "256K tokens",
       "maxOutputTokens": "16K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -8543,19 +8543,19 @@
       "contextWindow": "256K tokens",
       "maxOutputTokens": "16K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -8667,19 +8667,19 @@
       "maxOutputTokens": "8K",
       "reasoning": true,
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -8790,20 +8790,20 @@
       "contextWindow": "256K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -8914,19 +8914,19 @@
       "contextWindow": "256K tokens",
       "maxOutputTokens": "16K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9035,17 +9035,17 @@
       "launchDate": "May 20, 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9087,17 +9087,17 @@
       "launchDate": "Jul 13, 2023",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9139,17 +9139,17 @@
       "launchDate": "Apr 30, 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9191,17 +9191,17 @@
       "launchDate": "Mar 21, 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9243,17 +9243,17 @@
       "launchDate": "May 20, 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9295,17 +9295,17 @@
       "launchDate": "Sep 10, 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9347,17 +9347,17 @@
       "launchDate": "Nov 2022",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9399,17 +9399,17 @@
       "launchDate": "Nov 24, 2022",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9451,17 +9451,17 @@
       "launchDate": "Nov 7, 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9503,17 +9503,17 @@
       "launchDate": "Aug 19, 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9555,17 +9555,17 @@
       "launchDate": "Oct 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9607,17 +9607,17 @@
       "launchDate": "Oct 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9659,17 +9659,17 @@
       "launchDate": "Oct 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "IMAGE"
+        "IMAGE \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9711,20 +9711,20 @@
       "launchDate": "Oct 29, 2025",
       "modelLifecycle": "Legacy in ap-northeast-2; Active in other Regions",
       "inputModalities": [
-        "IMAGE",
-        "SPEECH",
-        "TEXT",
-        "VIDEO"
+        "IMAGE \u2014 YES",
+        "SPEECH \u2014 YES",
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "StartAsyncInvoke"
+        "Invoke \u2014 Yes",
+        "StartAsyncInvoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9767,19 +9767,19 @@
       "launchDate": "Dec 4, 2024",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "IMAGE",
-        "SPEECH",
-        "TEXT",
-        "VIDEO"
+        "IMAGE \u2014 YES",
+        "SPEECH \u2014 YES",
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "EMBEDDING"
+        "EMBEDDING \u2014 YES"
       ],
       "apisSupported": [
-        "StartAsyncInvoke"
+        "StartAsyncInvoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -9817,17 +9817,17 @@
       "launchDate": "Feb 11, 2025",
       "modelLifecycle": "Legacy",
       "inputModalities": [
-        "TEXT",
-        "VIDEO"
+        "TEXT \u2014 YES",
+        "VIDEO \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke"
+        "Invoke \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -10021,20 +10021,20 @@
       "contextWindow": "4K tokens",
       "maxOutputTokens": "4K",
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -10145,17 +10145,17 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -10204,17 +10204,17 @@
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Invoke",
-        "Converse"
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime"
+        "bedrock-runtime \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -10263,19 +10263,19 @@
       "contextWindow": "203K tokens",
       "maxOutputTokens": "128K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -10371,19 +10371,19 @@
       "contextWindow": "203K tokens",
       "maxOutputTokens": "128K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -10494,19 +10494,19 @@
       "contextWindow": "200K tokens",
       "maxOutputTokens": "128K",
       "inputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Invoke",
-        "Converse"
+        "Chat Completions \u2014 Yes",
+        "Invoke \u2014 Yes",
+        "Converse \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-runtime",
-        "bedrock-mantle"
+        "bedrock-runtime \u2014 Yes",
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
@@ -10602,18 +10602,18 @@
       "contextWindow": "1M tokens",
       "reasoning": true,
       "inputModalities": [
-        "IMAGE",
-        "TEXT"
+        "IMAGE \u2014 YES",
+        "TEXT \u2014 YES"
       ],
       "outputModalities": [
-        "TEXT"
+        "TEXT \u2014 YES"
       ],
       "apisSupported": [
-        "Chat Completions",
-        "Responses"
+        "Chat Completions \u2014 Yes",
+        "Responses \u2014 Yes"
       ],
       "endpointsSupported": [
-        "bedrock-mantle"
+        "bedrock-mantle \u2014 Yes"
       ],
       "programmaticAccess": [
         {
